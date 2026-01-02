@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lección 2 (2026 1T) – Razones para agradecer y orar | Guía MEAC Interactiva</title>
+  <style>
+    body { font-family: Arial, sans-serif; background:#f4f7f9; padding:20px; position:relative }
+    h1 { text-align:center; color:#2c3e50 }
+    .versiculo { background:#fff; border-left:5px solid #34495e; padding:15px; margin-bottom:20px; font-style:italic }
+    .boton, .sub-boton, .volver {
+      display:flex; align-items:center; gap:10px; width:100%; padding:15px; margin:10px 0; font-size:16px;
+      background:#3498db; color:#fff; border:none; border-radius:8px; cursor:pointer; text-align:left
+    }
+    .sub-boton{ background:#27ae60 }
+    .volver{ background:#7f8c8d }
+    .boton:hover, .sub-boton:hover, .volver:hover{ opacity:.9 }
+    .contenido, .sub-contenido{
+      display:none; padding:15px; background:#fff; border:2px solid #2980b9;
+      border-radius:8px; margin-bottom:20px
+    }
+    .color-dot{ width:14px; height:14px; border-radius:50%; display:inline-block }
+    .dot-yellow{ background:yellow }
+    .dot-blue{ background:navy }
+    .dot-green{ background:green }
+    .dot-red{ background:red }
+    ul{ margin-top:10px }
+    .marca{ position:fixed; bottom:10px; right:20px; color:#888; font-weight:bold }
+    .ejemplo{ color:#555; font-style:italic; margin-top:8px }
+    .desarrollo{ margin-top:6px; color:#333; font-size:14px }
+    .nota{ font-size:13px; color:#555; margin-top:8px }
+  </style>
+</head>
+<body>
+  <h1>Lección 2: Razones para agradecer y orar – Guía Interactiva MEAC</h1>
+
+  <!-- Versículo de memoria (completo) -->
+  <div class="versiculo">
+    “Estoy seguro: el que empezó en ustedes la buena obra, la irá perfeccionando hasta
+    el día de Jesucristo” (Fil. 1:6).<br/>
+    <strong>Filipenses 1:6</strong>
+  </div>
+
+  <!-- Inicio / Botones MEAC -->
+  <div id="inicio">
+    <button class="boton" onclick="mostrarSeccion('motiva')">
+      <span class="color-dot dot-yellow"></span> MOTIVA – Mueve el corazón
+    </button>
+    <button class="boton" onclick="mostrarSeccion('explora')">
+      <span class="color-dot dot-blue"></span> EXPLORA – Escudriña la Palabra
+    </button>
+    <button class="boton" onclick="mostrarSeccion('aplica')">
+      <span class="color-dot dot-green"></span> APLICA – Analiza tu comunión con Dios
+    </button>
+    <button class="boton" onclick="mostrarSeccion('crea')">
+      <span class="color-dot dot-red"></span> CREA – Comparte y testifica
+    </button>
+  </div>
+
+  <!-- MOTIVA -->
+  <div id="motiva" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('motiva1')">❓ Pregunta inicial</button>
+    <button class="sub-boton" onclick="mostrarDetalle('motiva2')">🤝 Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="motiva1" class="sub-contenido">
+    <p><strong>Pregunta:</strong> Piensa en esta última semana: ¿por qué tres cosas concretas estás agradecido y cómo las relacionas con la “buena obra” que Dios comenzó en ti?</p>
+    <p class="ejemplo">Ejemplo 1: “Agradezco por una oración contestada, una reconciliación familiar y un mensaje bíblico que me levantó el ánimo.”</p>
+    <p class="ejemplo">Ejemplo 2: “Doy gracias por el cuidado en el trabajo, por la iglesia que ora por mí y por la paz que siento al leer la Biblia.”</p>
+  </div>
+
+  <div id="motiva2" class="sub-contenido">
+    <p><strong>Dinámica:</strong> El maestro invita a que, en ronda, cada persona diga una frase corta que comience con “Doy gracias a Dios porque…”. Al final, el maestro resume en una breve oración de gratitud por todo lo compartido.</p>
+    <p class="ejemplo">Ejemplo 1: “Doy gracias a Dios porque me sostiene aunque a veces dude.”</p>
+    <p class="ejemplo">Ejemplo 2: “Doy gracias a Dios porque usa incluso mis errores para acercarme a Él.”</p>
+  </div>
+
+  <!-- EXPLORA -->
+  <div id="explora" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('explora1')">📖 Textos clave</button>
+    <button class="sub-boton" onclick="mostrarDetalle('explora2')">💬 Preguntas de estudio</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="explora1" class="sub-contenido">
+    <p>
+      Filipenses 1:3–8<br/>
+      <span class="desarrollo">
+        Pablo da gracias por la comunión de los filipenses en el evangelio “desde el primer día hasta ahora”;
+        su gratitud nace de una relación viva y recíproca en la misión.
+      </span><br/>
+      Filipenses 1:9–11<br/>
+      <span class="desarrollo">
+        La oración de Pablo se centra en que el amor crezca “más y más en ciencia y en todo conocimiento”,
+        produciendo discernimiento, sinceridad y frutos de justicia.
+      </span><br/>
+      Filipenses 1:12–18<br/>
+      <span class="desarrollo">
+        El encarcelamiento de Pablo, lejos de ser derrota, se convierte en oportunidad para el “progreso del evangelio”;
+        otros se animan a predicar con más valentía.
+      </span><br/>
+      Colosenses 1:3–8<br/>
+      <span class="desarrollo">
+        Pablo agradece por la fe, el amor y la esperanza de los colosenses, frutos del evangelio que “da fruto y crece en todo el mundo”.
+      </span><br/>
+      Colosenses 1:9–12<br/>
+      <span class="desarrollo">
+        Pablo ora para que sean llenos del conocimiento de la voluntad de Dios, anden “como es digno del Señor”,
+        den fruto en toda buena obra y den gracias al Padre.
+      </span><br/>
+      1 Corintios 13:1–8<br/>
+      <span class="desarrollo">
+        El amor es superior a cualquier don espiritual; sin amor, aún las mejores obras pierden su valor delante de Dios.
+      </span><br/>
+      Jeremías 17:9<br/>
+      <span class="desarrollo">
+        El corazón humano es engañoso; necesitamos que Dios purifique nuestras motivaciones en la oración y la gratitud.
+      </span><br/>
+      Salmo 119:105; Isaías 30:21<br/>
+      <span class="desarrollo">
+        La Palabra de Dios alumbra el camino y el Espíritu guía: juntos forman la base para discernir Su voluntad al orar.
+      </span>
+    </p>
+    <p class="nota">
+      Sugerencia: lean estos textos en voz alta, repartidos en el grupo (1–2 versículos por persona) y pidan que cada uno
+      subraye una palabra clave que relacione con gratitud u oración.
+    </p>
+  </div>
+
+  <div id="explora2" class="sub-contenido">
+    <ul>
+      <li>
+        Según Filipenses 1:3–8, ¿qué elementos de la relación entre Pablo y los filipenses muestran una comunión profunda en el evangelio?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Oran unos por otros y se sostienen en la misión, aun a la distancia.”</p>
+      <p class="ejemplo">Ejemplo 2: “Comparten gozo y apoyo material en medio de las pruebas.”</p>
+
+      <li>
+        En Filipenses 1:9–11, ¿por qué el amor debe ir unido a conocimiento y discernimiento? ¿Qué peligro hay en un amor sin discernimiento?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Sin discernimiento puedo aprobar lo que hiere a otros o contradice la voluntad de Dios.”</p>
+      <p class="ejemplo">Ejemplo 2: “El amor guiado por la Palabra sabe decir ‘sí’ y ‘no’ con sabiduría.”</p>
+
+      <li>
+        ¿Cómo logra Pablo ver su encarcelamiento como bendición para el evangelio (Fil. 1:12–18)? ¿Qué enseña esto sobre ver nuestras circunstancias con los ojos de la fe?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Reconoce que sus cadenas abren puertas para testificar a los guardias.”</p>
+      <p class="ejemplo">Ejemplo 2: “Al ver el fruto en otros obreros, se alegra aun cuando su situación no cambia.”</p>
+
+      <li>
+        De acuerdo con Colosenses 1:3–8, ¿qué frutos produce el evangelio en la vida de una iglesia agradecida?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “Fe firme en Cristo, amor práctico hacia los hermanos y esperanza viva del cielo.”</p>
+      <p class="ejemplo">Ejemplo 2: “Testimonio que se extiende más allá de su propia ciudad.”</p>
+
+      <li>
+        Colosenses 1:9–12 muestra una oración muy amplia. ¿Qué diferencia hay entre pedir solo por nuestras necesidades inmediatas y orar como Pablo por carácter, discernimiento y gratitud?
+      </li>
+      <p class="ejemplo">Ejemplo 1: “La oración deja de ser solo ‘sácame de este problema’ y se convierte en ‘haz tu obra en mí’.”</p>
+      <p class="ejemplo">Ejemplo 2: “Dios usa incluso las pruebas para formar en nosotros fe, amor y perseverancia.”</p>
+    </ul>
+  </div>
+
+  <!-- APLICA -->
+  <div id="aplica" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('aplica1')">🧠 Reflexión personal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('aplica2')">✨ Oración en grupo</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="aplica1" class="sub-contenido">
+    <p><strong>Reflexión:</strong> Si comparas tus oraciones habituales con las de Pablo (Fil. 1:9–11; Col. 1:9–12), ¿qué necesitas ajustar: el enfoque, las prioridades, el tiempo, la actitud de gratitud?</p>
+    <p class="ejemplo">Ejemplo 1: “Me doy cuenta de que oro más por problemas que por crecimiento espiritual.”</p>
+    <p class="ejemplo">Ejemplo 2: “Quiero incluir a otros hermanos por nombre y dar gracias por ellos, no solo pedir por mí.”</p>
+  </div>
+
+  <div id="aplica2" class="sub-contenido">
+    <p>
+      <strong>Oración guiada:</strong><br/>
+      1) Cada uno menciona en una frase algo por lo que da gracias.<br/>
+      2) Luego, en una frase, pide conocimiento de la voluntad de Dios.<br/>
+      3) Finalmente, el maestro cierra pidiendo que el Señor “perfeccione la buena obra” en toda la clase.
+    </p>
+    <p class="ejemplo">Ejemplo 1: “Gracias, Señor, por tu paciencia conmigo y por tu Palabra que me guía.”</p>
+    <p class="ejemplo">Ejemplo 2: “Te pido que me enseñes a decidir según tu voluntad y no según mi corazón engañoso.”</p>
+  </div>
+
+  <!-- CREA -->
+  <div id="crea" class="contenido">
+    <button class="sub-boton" onclick="mostrarDetalle('crea1')">📌 Desafío semanal</button>
+    <button class="sub-boton" onclick="mostrarDetalle('crea2')">✍️ Actividad grupal</button>
+    <button class="volver" onclick="volverInicio()">⬅️ Volver</button>
+  </div>
+
+  <div id="crea1" class="sub-contenido">
+    <p>
+      <strong>Desafío:</strong> Durante esta semana, antes de cada oración personal, anota (o repite en voz alta) al menos una razón específica para agradecer y una persona por la que interceder.
+    </p>
+    <p class="ejemplo">Ejemplo 1: “Cada noche agradezco por algo concreto del día y oro por un miembro de mi iglesia.”</p>
+    <p class="ejemplo">Ejemplo 2: “Al orar antes de salir de casa, doy gracias por la salvación y pido por alguien que aún no conoce a Cristo.”</p>
+  </div>
+
+  <div id="crea2" class="sub-contenido">
+    <p>
+      <strong>Actividad:</strong><br/>
+      El maestro invita a formar una “cadena de gratitud y oración”. Una persona dice: “Doy gracias por… y oro por…”. La siguiente continúa sin romper el ritmo. Al final, todos repiten juntos Filipenses 1:6 como confesión de confianza.
+    </p>
+    <p class="ejemplo">Ejemplo 1: “Doy gracias por tu iglesia y oro por quienes están desanimados.”</p>
+    <p class="ejemplo">Ejemplo 2: “Doy gracias por tu Palabra y oro por quienes aún no la leen.”</p>
+  </div>
+
+  <div class="marca">Educa144k</div>
+
+  <script>
+    function mostrarSeccion(id){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='none';
+      document.getElementById(id).style.display='block';
+    }
+    function mostrarDetalle(id){
+      document.querySelectorAll('.sub-contenido').forEach(el => el.style.display='none');
+      document.getElementById(id).style.display='block';
+    }
+    function volverInicio(){
+      ocultarTodo();
+      document.getElementById('inicio').style.display='block';
+    }
+    function ocultarTodo(){
+      document.querySelectorAll('.contenido, .sub-contenido').forEach(el => el.style.display='none');
+    }
+  </script>
+</body>
+</html>
